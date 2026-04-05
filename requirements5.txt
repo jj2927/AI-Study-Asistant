@@ -1,0 +1,17 @@
+streamlit
+langchain==0.2.1
+langchain-community==0.2.1
+langchain-text-splitters==0.2.0
+faiss-cpu
+pypdf
+sentence-transformers
+SpeechRecognition
+pyttsx3
+requests
+pyaudio
+
+# Fix conflicts
+pydantic<2
+openai>=1.58.1
+python-dotenv>=1.0.1
+Pillow>=10.2.0,<10.3.0
